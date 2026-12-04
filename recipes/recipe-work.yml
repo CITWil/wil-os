@@ -10,12 +10,12 @@ image-version: stable #-20260508 -last 43 # latest is also supported if you want
 # module configuration, executed in order
 # you can include multiple instances of the same module
 modules:
-  - type: files 
-    files:
-    #  - source: PearDark/*  #If needed to redeploy PearCursors
-      #  destination: /var/home/.icons
-      - source: LockScreenUi.qml  #ScreenLock test
-        destination: /usr/share/plasma/shells/org.kde.plasma.desktop/contents/lockscreen/
+  #- type: files 
+  #  files:
+  #  #  - source: PearDark/*  #If needed to redeploy PearCursors
+  #    #  destination: /var/home/.icons
+  #    - source: LockScreenUi.qml  #ScreenLock test
+  #      destination: /usr/share/plasma/shells/org.kde.plasma.desktop/contents/lockscreen/
   - type: dnf
     repos:
       copr:
