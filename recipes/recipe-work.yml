@@ -77,8 +77,8 @@ modules:
         - temurin-21-jdk #temp until icedtea catches up if it does
         - icedtea-web
         - carla
-        - firefox
-        - firefoxpwa #PackageCloud Repo File https://packagecloud.io/filips/FirefoxPWA
+        #- firefox
+        #- firefoxpwa #PackageCloud Repo File https://packagecloud.io/filips/FirefoxPWA
         - openvpn3-client
         - dialog #winapps
         - yad #winapps Launcher
